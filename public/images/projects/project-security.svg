@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0B0D14" />
+  <path d="M400 85 L540 145 V255 C540 340 475 395 400 420 C325 395 260 340 260 255 V145 L400 85 Z" fill="#10121A" stroke="#B6FF5C" stroke-width="2.5" />
+  <path d="M360 250 L390 280 L450 215" stroke="#00D9FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="400" y="460" text-anchor="middle" fill="#A1A1AA" font-family="monospace" font-size="14">SECURITY POSTURE &amp; HEADER AUDITOR</text>
+</svg>

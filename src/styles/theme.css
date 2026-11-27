@@ -1,0 +1,21 @@
+:root {
+  --bg-primary: #08090d;
+  --bg-secondary: #10121a;
+  --bg-elevated: #161924;
+  --accent-purple: #8b5cf6;
+  --accent-cyan: #00d9ff;
+  --accent-neon: #b6ff5c;
+  --text-primary: #f5f5f7;
+  --text-muted: #a1a1aa;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(139, 92, 246, 0.35);
+}
+
+/* Neural Developer Mode (Easter Egg) overrides */
+html.dev-mode {
+  --border-glow: rgba(182, 255, 92, 0.48);
+}
+
+html.dev-mode .dev-grid-overlay {
+  opacity: 0.28;
+}

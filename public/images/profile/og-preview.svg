@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#08090D" />
+  <circle cx="960" cy="180" r="220" fill="#8B5CF6" fill-opacity="0.16" />
+  <circle cx="240" cy="500" r="200" fill="#00D9FF" fill-opacity="0.12" />
+  <rect x="64" y="64" width="1072" height="502" rx="32" fill="#10121A" stroke="rgba(255,255,255,0.1)" />
+  <rect x="116" y="130" width="76" height="76" rx="20" fill="#161924" stroke="#8B5CF6" stroke-width="2" />
+  <text x="154" y="178" text-anchor="middle" fill="#F5F5F7" font-family="system-ui, sans-serif" font-size="30" font-weight="700">KC</text>
+  <text x="116" y="275" fill="#F5F5F7" font-family="system-ui, sans-serif" font-size="56" font-weight="700">Kartik Chaudhary</text>
+  <text x="116" y="335" fill="#00D9FF" font-family="system-ui, sans-serif" font-size="28" font-weight="600">AI Engineer &amp; Software Developer</text>
+  <text x="116" y="405" fill="#A1A1AA" font-family="system-ui, sans-serif" font-size="22">AI • Machine Learning • Generative AI • Cloud • Cybersecurity</text>
+</svg>

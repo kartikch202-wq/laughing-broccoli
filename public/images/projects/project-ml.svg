@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0B0D14" />
+  <rect x="90" y="90" width="620" height="320" rx="24" fill="#10121A" stroke="rgba(255,255,255,0.1)" />
+  <path d="M140 340 C220 320, 270 210, 350 230 C430 250, 490 150, 660 140" stroke="#00D9FF" stroke-width="3.5" fill="none" />
+  <path d="M140 355 C240 345, 310 280, 400 265 C500 250, 560 190, 660 185" stroke="#8B5CF6" stroke-width="2.5" stroke-dasharray="6 6" fill="none" />
+  <circle cx="350" cy="230" r="6" fill="#B6FF5C" />
+  <circle cx="490" cy="175" r="6" fill="#00D9FF" />
+  <text x="130" y="135" fill="#A1A1AA" font-family="monospace" font-size="14">ML INFERENCE &amp; EVALUATION PIPELINE</text>
+</svg>

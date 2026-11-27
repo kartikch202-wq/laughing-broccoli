@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0B0D14" />
+  <rect x="48" y="48" width="704" height="354" rx="24" fill="#10121A" stroke="rgba(0,217,255,0.4)" stroke-width="2" />
+  <rect x="84" y="84" width="632" height="282" rx="16" stroke="rgba(139,92,246,0.28)" stroke-dasharray="6 6" />
+  <circle cx="400" cy="175" r="42" fill="#161924" stroke="#8B5CF6" stroke-width="2" />
+  <path d="M385 175 L396 186 L418 164" stroke="#B6FF5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="400" y="265" text-anchor="middle" fill="#F5F5F7" font-family="system-ui, sans-serif" font-size="22" font-weight="700">VERIFIED CREDENTIAL TEMPLATE</text>
+  <text x="400" y="302" text-anchor="middle" fill="#A1A1AA" font-family="monospace" font-size="14">Replace image path in src/data/certifications.ts</text>
+</svg>
